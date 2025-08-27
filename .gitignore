@@ -1,0 +1,9 @@
+.env
+camera_server.log
+captures/*
+.vscode
+upload_to_supabase.py
+yolov8n.pt
+cameras.csv
+visualizations/*
+__pycache__
